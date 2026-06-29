@@ -1,0 +1,2 @@
+dataset,quality_score,total_checks,failed_checks,publish_decision
+telemetry,100.0,11,0,APPROVED

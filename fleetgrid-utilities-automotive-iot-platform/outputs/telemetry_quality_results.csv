@@ -1,0 +1,12 @@
+column,check,status,failures
+telemetry_id,not_null,PASS,0
+telemetry_id,unique,PASS,0
+asset_id,not_null,PASS,0
+asset_type,not_null,PASS,0
+asset_type,accepted_values,PASS,0
+temperature,not_null,PASS,0
+temperature,min_value,PASS,0
+temperature,max_value,PASS,0
+vibration,not_null,PASS,0
+vibration,min_value,PASS,0
+vibration,max_value,PASS,0

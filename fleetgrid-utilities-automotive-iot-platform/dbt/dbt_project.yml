@@ -1,0 +1,5 @@
+name: fleetgrid_utilities_automotive_iot_platform
+version: '1.0.0'
+config-version: 2
+profile: domain_analytics
+model-paths: ['models']

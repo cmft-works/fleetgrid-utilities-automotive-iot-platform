@@ -1,0 +1,28 @@
+{
+  "telemetry_id": {
+    "nullable": false,
+    "unique": true
+  },
+  "asset_id": {
+    "nullable": false
+  },
+  "asset_type": {
+    "nullable": false,
+    "accepted_values": [
+      "UTILITY_METER",
+      "TRANSFORMER",
+      "EV_CHARGER",
+      "VEHICLE"
+    ]
+  },
+  "temperature": {
+    "nullable": false,
+    "min": -40,
+    "max": 250
+  },
+  "vibration": {
+    "nullable": false,
+    "min": 0,
+    "max": 100
+  }
+}
